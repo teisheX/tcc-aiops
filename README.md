@@ -17,6 +17,16 @@
 
 Em vez de PowerPoint, fiz os slides da defesa como uma aplicação web. O código da plataforma apresentada está em **[mcp-sre](https://github.com/teisheX/mcp-sre)**.
 
+## A ideia do TCC
+
+Quem mantém uma VPS geralmente descobre o problema quando o sistema já caiu. O trabalho propõe uma plataforma que acompanha o servidor, organiza o que deu errado em incidentes e usa um LLM para explicar a causa provável, com uma pessoa aprovando o que será feito.
+
+Três conceitos sustentam a proposta:
+
+- **SRE**: tratar operação e confiabilidade como problema de engenharia
+- **AIOps**: usar IA para analisar o que o monitoramento coleta
+- **LLM como agente**: o modelo interpreta o contexto e sugere o próximo passo
+
 ## Roteiro
 
 | # | Tema |
